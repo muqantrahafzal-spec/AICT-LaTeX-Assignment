@@ -1,0 +1,266 @@
+% Updated for GitHub practical assignment
+\documentclass[12pt,a4paper]{article}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=0.8in]{geometry}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{titlesec}
+
+% Colors
+\definecolor{maroon}{RGB}{128,40,65}
+\definecolor{lightmaroon}{RGB}{250,240,243}
+
+% Formatting
+\hypersetup{
+    colorlinks=true,
+    linkcolor=maroon,
+    urlcolor=maroon
+}
+
+\titleformat{\section}
+{\large\bfseries\color{maroon}}
+{\thesection}{0.7em}{}
+
+\setlength{\parskip}{6pt}
+\setlength{\parindent}{0pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small AICT Assignment}
+\rhead{\small Artificial Intelligence in Education}
+\cfoot{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Document
+\begin{document}
+
+% PAGE 1: COVER PAGE
+\begin{titlepage}
+\centering
+
+\vspace*{1.2cm}
+
+{\Large\bfseries UNIVERSITY OF ENGINEERING AND TECHNOLOGY}\\[0.2cm]
+{\large Faisalabad Campus}
+
+\vspace{1.5cm}
+
+{\Large\color{maroon}\bfseries DEPARTMENT OF DATA SCIENCE}
+
+\vspace{1.8cm}
+
+{\Huge\bfseries\color{maroon} ROLE OF ARTIFICIAL}\\[0.2cm]
+{\Huge\bfseries\color{maroon} INTELLIGENCE IN EDUCATION}
+
+\vspace{0.5cm}
+
+{\large AICT Assignment}
+
+\vspace{0.3cm}
+
+\begin{center}
+\includegraphics[
+    width=0.60\textwidth,
+    height=4.5cm,
+    keepaspectratio
+]{airoleinedu.png}
+\end{center}
+
+\vspace{0.3cm}
+
+\vspace{2cm}
+
+\begin{tabular}{rl}
+\textbf{Submitted By:} & Muqantrah Afzal \\[0.3cm]
+\textbf{Registration No:} & 2026-DS-339 \\[0.3cm]
+\textbf{Course:} & AICT \\[0.3cm]
+\textbf{Submitted To:} & Sir Shehrox \\[0.3cm]
+\textbf{Department:} & Data Science \\
+\end{tabular}
+
+\vfill
+
+\end{titlepage}
+
+% PAGE 2
+\section{Introduction}
+
+Artificial Intelligence (AI) is a technology that enables computers
+to perform tasks that usually require human intelligence. These tasks
+include learning, problem-solving, and understanding information.
+
+AI is becoming an important part of education. It helps students
+learn more effectively and supports teachers in managing their
+educational activities. Examples include smart learning applications,
+online tutors, and automated assessment systems.
+
+\section{Benefits of Artificial Intelligence}
+
+Artificial Intelligence provides several benefits in education:
+
+\begin{itemize}[leftmargin=1.5cm]
+    \item \textbf{Personalized Learning:} AI adjusts learning material
+    according to each student's needs.
+
+    \item \textbf{Quick Feedback:} Students can receive immediate
+    feedback on their work.
+
+    \item \textbf{Time Saving:} Teachers can use AI tools to help
+    manage routine tasks.
+
+    \item \textbf{Easy Access:} Students can access learning resources
+    through digital platforms.
+\end{itemize}
+
+\section{Role of AI in Modern Education}
+
+AI supports both students and teachers by making educational
+activities more organized and accessible. It can recommend useful
+resources, identify learning difficulties, and provide additional
+practice to students.
+
+% PAGE 3
+\section{Applications of Artificial Intelligence}
+
+Some common applications of AI in education are:
+
+\begin{enumerate}[leftmargin=1.5cm]
+    \item \textbf{AI Tutors:} Provide guidance and explanations
+    to students.
+
+    \item \textbf{Automated Grading:} Help teachers check objective
+    questions and assignments.
+
+    \item \textbf{Language Learning:} Support pronunciation,
+    grammar, and vocabulary practice.
+
+    \item \textbf{Learning Platforms:} Recommend educational
+    content according to student progress.
+\end{enumerate}
+
+\section{Comparison of Traditional and AI-Based Learning}
+
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{|X|X|X|}
+\hline
+\textbf{Feature} & \textbf{Traditional Learning} &
+\textbf{AI-Based Learning} \\
+\hline
+Learning Style & Mostly common for all students &
+Can be personalized \\
+\hline
+Feedback & Usually takes more time &
+Can be provided quickly \\
+\hline
+Availability & Depends on class timings &
+Can be available online \\
+\hline
+Assessment & Often requires manual checking &
+Can automate some assessments \\
+\hline
+\end{tabularx}
+\end{center}
+
+\section{Working Process of AI in Education}
+
+\begin{figure}[h!]
+\centering
+
+\begin{tikzpicture}[
+    block/.style={
+        rectangle,
+        rounded corners=5pt,
+        draw=maroon,
+        fill=lightmaroon,
+        minimum width=7cm,
+        minimum height=0.7cm,
+        align=center,
+        font=\small\bfseries
+    },
+    arrow/.style={->,thick,maroon}
+]
+
+\node[block] (a) at (0,0)
+{Student Learning Needs};
+
+\node[block] (b) at (0,-1.1)
+{Artificial Intelligence Tools};
+
+\node[block] (c) at (0,-2.2)
+{Personalized Learning};
+
+\node[block] (d) at (0,-3.3)
+{Improved Learning Outcomes};
+
+\draw[arrow] (a.south) -- (b.north);
+\draw[arrow] (b.south) -- (c.north);
+\draw[arrow] (c.south) -- (d.north);
+
+\end{tikzpicture}
+
+\caption{Role of Artificial Intelligence in Education}
+\label{fig:ai-education}
+\end{figure}
+
+% PAGE 4
+\section{Challenges of Artificial Intelligence}
+
+Although AI has many advantages, it also has some challenges:
+
+\begin{itemize}[leftmargin=1.5cm]
+    \item \textbf{Privacy Issues:} Personal information must be
+    protected.
+
+    \item \textbf{Internet Dependency:} Many AI tools require
+    a stable internet connection.
+
+    \item \textbf{Accuracy:} AI-generated information may sometimes
+    be incorrect.
+
+    \item \textbf{Overdependence:} Students should not depend
+    completely on AI tools.
+\end{itemize}
+
+\section{Conclusion}
+
+Artificial Intelligence is changing the way students learn and
+teachers teach. It provides personalized learning, quick feedback,
+and easy access to educational resources.
+
+However, AI should be used responsibly. It should support teachers
+and students rather than replace human thinking and creativity.
+With proper use, AI can make education more effective and accessible.
+
+\begin{thebibliography}{9}
+
+\bibitem{unesco}
+UNESCO.
+\textit{Artificial Intelligence in Education}.
+\url{https://www.unesco.org/en/digital-education/artificial-intelligence}
+
+\bibitem{unesco2}
+UNESCO.
+\textit{Guidance for Generative AI in Education and Research}.
+2023.
+\url{https://unesdoc.unesco.org/ark:/48223/pf0000386693}
+
+\bibitem{holmes}
+W. Holmes, M. Bialik, and C. Fadel.
+\textit{Artificial Intelligence in Education}.
+Center for Curriculum Redesign, 2019.
+
+\end{thebibliography}
+
+\end{document}
